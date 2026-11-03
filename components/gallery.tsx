@@ -53,7 +53,7 @@ export function Gallery() {
   return (
     <section id="gallery" className="py-20 bg-card">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
+        <div className="text-center mb-12" data-reveal>
           <span className="inline-block bg-[#2A5A44]/10 text-[#2A5A44] px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wide mb-4">
             Our Gallery
           </span>
@@ -70,6 +70,7 @@ export function Gallery() {
           {galleryImages.map((image, index) => (
             <button
               key={image.src}
+              data-reveal
               onClick={() => setSelectedImage(image)}
               className={`group relative overflow-hidden rounded-xl cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 ${
                 index === 0 || index === 5 ? "md:col-span-2 md:row-span-2" : ""

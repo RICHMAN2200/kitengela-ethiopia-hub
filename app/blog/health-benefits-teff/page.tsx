@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/health-benefits-teff" },
   title: "Health Benefits of Teff: Ethiopia's Ancient Superfood | Kitengela Injera Hub",
   description:
     "Discover the incredible health benefits of teff, Ethiopia's ancient grain packed with protein, iron, fiber and nutrients used to make authentic injera.",

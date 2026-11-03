@@ -40,15 +40,14 @@ export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const socialLinks = [
-    { name: "Facebook", icon: FacebookIcon, href: "#" },
-    { name: "Instagram", icon: InstagramIcon, href: "#" },
-    { name: "TikTok", icon: TikTokIcon, href: "#" },
-    { name: "X", icon: XIcon, href: "#" },
+    { name: "Facebook", icon: FacebookIcon, href: "https://www.facebook.com/people/Kitengela-Injera-hub/61589508767893/?rdid=RxDjpii44yOVYLFB&share_url=https://www.facebook.com/share/18WFHzkxY2/" },
+    { name: "Instagram", icon: InstagramIcon, href: "https://www.instagram.com/kitengelainjerahub" },
+    { name: "X", icon: XIcon, href: "https://x.com/KitengelaInjerahub" },
     { name: "WhatsApp", icon: WhatsAppIcon, href: "https://wa.me/254719377666" },
   ]
 
   return (
-    <header className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+    <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-xl border-b border-border/70 shadow-[0_6px_24px_-20px_rgba(74,40,16,0.55)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between py-3">
           <Link href="/" className="flex items-center gap-3">
@@ -57,7 +56,7 @@ export function Header() {
               alt="Kitengela Injera Hub Logo"
               width={60}
               height={60}
-              className="w-14 h-14 object-contain"
+              className="w-14 h-14 object-contain transition-transform duration-300 hover:scale-105"
             />
             <span className="hidden sm:block font-serif text-lg font-bold text-foreground">
               Kitengela Injera Hub
@@ -94,7 +93,7 @@ export function Header() {
                   href={social.href}
                   target={social.href.startsWith("http") ? "_blank" : undefined}
                   rel={social.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                  className="p-2 text-muted-foreground hover:text-primary hover:bg-primary/10 rounded-full transition-colors"
+                  className="social-link p-2 text-muted-foreground hover:text-primary hover:bg-primary/10 rounded-full"
                   aria-label={social.name}
                 >
                   <social.icon />
@@ -151,7 +150,7 @@ export function Header() {
                     href={social.href}
                     target={social.href.startsWith("http") ? "_blank" : undefined}
                     rel={social.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                    className="p-2 text-muted-foreground hover:text-primary hover:bg-primary/10 rounded-full transition-colors"
+                    className="social-link p-2 text-muted-foreground hover:text-primary hover:bg-primary/10 rounded-full"
                     aria-label={social.name}
                   >
                     <social.icon />

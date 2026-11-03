@@ -18,7 +18,7 @@ export function Hero() {
   ]
 
   return (
-    <section className="relative py-12 md:py-20 bg-background overflow-hidden">
+    <section className="relative py-16 md:py-24 bg-[radial-gradient(ellipse_at_75%_35%,rgba(201,141,67,0.12),transparent_42%),linear-gradient(180deg,#fffdf7_0%,#FDF9ED_100%)] overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-0 right-0 w-96 h-96 bg-primary rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
@@ -28,7 +28,7 @@ export function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
         <div className="flex flex-col lg:flex-row items-center gap-12">
           {/* Content */}
-          <div className="flex-1">
+          <div className="flex-1" data-reveal>
             <span className="inline-block bg-[#2A5A44]/10 text-[#2A5A44] px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wide mb-6">
               Chuna Estate, New Valley, Kitengela
             </span>
@@ -58,14 +58,14 @@ export function Hero() {
                 href="https://wa.me/254719377666?text=Hello%2C%20I%20would%20like%20to%20order%20fresh%20injera"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3.5 rounded-lg text-base font-semibold hover:bg-primary/90 transition-all hover:-translate-y-0.5 shadow-lg shadow-primary/25"
+                className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3.5 rounded-xl text-base font-semibold hover:bg-primary/90 transition-all hover:-translate-y-0.5 shadow-lg shadow-primary/25"
               >
                 Order on WhatsApp
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 href="tel:0719377666"
-                className="inline-flex items-center gap-2 bg-card text-foreground px-6 py-3.5 rounded-lg text-base font-semibold border-2 border-[#C98D43] hover:bg-[#C98D43]/10 transition-colors"
+                className="inline-flex items-center gap-2 bg-card/80 text-foreground px-6 py-3.5 rounded-xl text-base font-semibold border border-[#C98D43]/60 hover:bg-[#C98D43]/10 transition-colors"
               >
                 Call to Order
               </Link>
@@ -76,7 +76,8 @@ export function Hero() {
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="bg-card rounded-xl border border-border p-4 text-center shadow-sm"
+                  data-reveal
+                  className="interactive-card bg-white/80 backdrop-blur rounded-2xl border border-border/80 p-4 text-center shadow-sm"
                 >
                   <div className="font-serif text-2xl md:text-3xl font-bold text-[#C98D43]">
                     {stat.number}
@@ -90,9 +91,9 @@ export function Hero() {
           </div>
 
           {/* Visual - Hero Image */}
-          <div className="flex-1 w-full max-w-md lg:max-w-lg">
+          <div className="hero-art flex-1 w-full max-w-md lg:max-w-lg" data-reveal>
             <div className="relative">
-              <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-[#C98D43]/30">
+              <div className="rounded-[2rem] overflow-hidden shadow-[0_35px_80px_-28px_rgba(74,40,16,0.48)] border-[6px] border-white ring-1 ring-[#C98D43]/40">
                 <Image
                   src="/images/injera-header-dark.png"
                   alt="Traditional Ethiopian Injera Platter with colorful stews and vegetables - Kitengela Injera Hub"
@@ -103,7 +104,7 @@ export function Hero() {
                 />
               </div>
               {/* Floating badge */}
-              <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground px-4 py-3 rounded-xl shadow-lg">
+              <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground px-5 py-3.5 rounded-2xl shadow-xl ring-4 ring-background">
                 <span className="block text-xs font-medium opacity-90">Fresh Daily</span>
                 <strong className="text-sm font-bold">Order Before 5PM</strong>
               </div>

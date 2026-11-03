@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowRight, Calendar, Clock, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog" },
   title: "Blog - Ethiopian Food, Injera Recipes & Culture | Kitengela Injera Hub",
   description: "Learn about Ethiopian cuisine, injera making, traditional recipes, and Ethiopian culture. Tips for cooking with teff, berbere spice recipes, and more from Kitengela Injera Hub.",
   keywords: "Ethiopian food blog, injera recipes, berbere spice, Ethiopian coffee, teff flour, Ethiopian cuisine Kitengela, traditional Ethiopian recipes",

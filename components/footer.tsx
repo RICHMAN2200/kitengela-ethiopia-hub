@@ -33,10 +33,9 @@ const WhatsAppIcon = () => (
 )
 
 const socialLinks = [
-  { name: "Facebook", icon: FacebookIcon, href: "#" },
-  { name: "Instagram", icon: InstagramIcon, href: "#" },
-  { name: "TikTok", icon: TikTokIcon, href: "#" },
-  { name: "X", icon: XIcon, href: "#" },
+  { name: "Facebook", icon: FacebookIcon, href: "https://www.facebook.com/people/Kitengela-Injera-hub/61589508767893/?rdid=RxDjpii44yOVYLFB&share_url=https://www.facebook.com/share/18WFHzkxY2/" },
+  { name: "Instagram", icon: InstagramIcon, href: "https://www.instagram.com/kitengelainjerahub" },
+  { name: "X", icon: XIcon, href: "https://x.com/KitengelaInjerahub" },
   { name: "WhatsApp", icon: WhatsAppIcon, href: "https://wa.me/254719377666" },
 ]
 

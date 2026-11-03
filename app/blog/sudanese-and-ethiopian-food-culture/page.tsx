@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/sudanese-and-ethiopian-food-culture" },
   title:
     "Sudanese and Ethiopian Food Culture: A Shared East African Culinary Heritage | Kitengela Injera Hub",
   description:

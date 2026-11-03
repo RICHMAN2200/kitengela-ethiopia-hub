@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/ethiopian-food-kitengela" },
   title: "Ethiopian Food in Kitengela: Fresh Injera, Berbere & Delivery | Kitengela Injera Hub",
   description:
     "Looking for authentic Ethiopian food in Kitengela? Discover fresh injera, homemade Berbere, Ethiopian coffee, Shiro and fast local delivery from Kitengela Injera Hub.",

@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/shiro-wot-recipe" },
   title: "How to Make Shiro Wot: Ethiopia's Comfort Food | Kitengela Injera Hub",
   description:
     "Learn how to make traditional Ethiopian Shiro Wot, a rich and flavorful chickpea stew made with Berbere and authentic Ethiopian spices.",

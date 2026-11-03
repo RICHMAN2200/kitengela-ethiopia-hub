@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/what-is-injera-ethiopian-flatbread" },
   title: "What is Injera? Complete Guide to Ethiopian Flatbread | Kitengela Injera Hub",
   description: "Learn everything about injera - the traditional Ethiopian sourdough flatbread. Discover its history, how it's made, nutritional benefits, and why it's central to Ethiopian cuisine.",
   keywords: "injera, Ethiopian bread, teff flatbread, Ethiopian food, sourdough bread, gluten-free bread, injera Kitengela, Ethiopian cuisine",

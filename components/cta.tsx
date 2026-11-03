@@ -4,7 +4,7 @@ import { MessageCircle, Phone } from "lucide-react"
 export function CTA() {
   return (
     <section className="py-20 bg-gradient-to-br from-[#B24F3F] to-[#8B3A2F] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center" data-reveal>
         <span className="inline-block bg-white/20 text-white px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wide mb-6">
           Order Now
         </span>

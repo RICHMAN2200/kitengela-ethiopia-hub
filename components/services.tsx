@@ -56,7 +56,7 @@ export function Services() {
   return (
     <section id="services" className="py-20 bg-card">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
+        <div className="text-center mb-12" data-reveal>
           <span className="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wide mb-4">
             What We Offer
           </span>
@@ -72,7 +72,8 @@ export function Services() {
           {services.map((service) => (
             <div
               key={service.title}
-              className="group bg-background border border-border rounded-xl p-6 hover:-translate-y-1 hover:shadow-lg hover:border-[#C98D43] transition-all duration-300"
+              data-reveal
+              className="interactive-card group bg-background border border-border/80 rounded-2xl p-6 hover:border-[#C98D43]"
             >
               <div className={`w-12 h-12 ${service.color} rounded-lg flex items-center justify-center text-white mb-4`}>
                 <service.icon className="w-5 h-5" />

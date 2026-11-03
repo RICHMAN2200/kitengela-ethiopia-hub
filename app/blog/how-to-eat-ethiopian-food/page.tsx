@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/how-to-eat-ethiopian-food" },
   title: "How to Eat Ethiopian Food: A Beginner's Guide | Kitengela Injera Hub",
   description: "Learn the traditional way of eating Ethiopian food—from tearing and scooping with injera to communal sharing and the beautiful art of gursha.",
   keywords: "how to eat Ethiopian food, injera etiquette, gursha, communal platter, Ethiopian dining, Ethiopian food Kitengela, hand eating guide",

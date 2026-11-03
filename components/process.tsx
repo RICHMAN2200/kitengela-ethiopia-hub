@@ -28,7 +28,7 @@ export function Process() {
   return (
     <section id="process" className="py-20 bg-secondary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
+        <div className="text-center mb-12" data-reveal>
           <span className="inline-block bg-[#2A5A44]/10 text-[#2A5A44] px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wide mb-4">
             How It Works
           </span>
@@ -44,7 +44,8 @@ export function Process() {
           {steps.map((step, index) => (
             <div
               key={step.number}
-              className="relative bg-card border border-border rounded-xl p-8 text-center shadow-sm"
+              data-reveal
+              className="interactive-card relative bg-card border border-border/80 rounded-2xl p-8 text-center shadow-sm"
             >
               {/* Connection line */}
               {index < steps.length - 1 && (
@@ -68,7 +69,7 @@ export function Process() {
         </div>
 
         {/* Benefits */}
-        <div className="mt-12 bg-card border border-border rounded-2xl p-8">
+        <div className="mt-12 bg-card border border-border rounded-2xl p-8" data-reveal>
           <div className="grid sm:grid-cols-3 gap-6 text-center">
             <div>
               <div className="text-3xl font-serif font-bold text-[#C98D43]">30-60</div>

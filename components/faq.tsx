@@ -44,7 +44,7 @@ export function FAQ() {
   return (
     <section id="faq" className="py-20 bg-background">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
+        <div className="text-center mb-12" data-reveal>
           <span className="inline-block bg-[#2A5A44]/10 text-[#2A5A44] px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wide mb-4">
             Common Questions
           </span>
@@ -60,7 +60,8 @@ export function FAQ() {
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className="bg-card border border-border rounded-xl overflow-hidden shadow-sm"
+              data-reveal
+              className="bg-card border border-border/80 rounded-2xl overflow-hidden shadow-sm transition-shadow hover:shadow-md"
             >
               <button
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}

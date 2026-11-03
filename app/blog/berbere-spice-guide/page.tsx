@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/berbere-spice-guide" },
   title: "Berbere Spice: The Soul of Ethiopian Cooking | Kitengela Injera Hub",
   description:
     "Discover Berbere spice, the fiery heart of Ethiopian cuisine. Learn its ingredients, history, uses, and where to order authentic Berbere in Kitengela.",

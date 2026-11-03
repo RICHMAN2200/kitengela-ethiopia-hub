@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/ethiopian-coffee-ceremony" },
   title: "The Ethiopian Coffee Ceremony: More Than Just Coffee | Kitengela Injera Hub",
   description:
     "Discover the Ethiopian coffee ceremony, a timeless tradition of hospitality, roasting, storytelling, and connection deeply rooted in Ethiopian culture.",

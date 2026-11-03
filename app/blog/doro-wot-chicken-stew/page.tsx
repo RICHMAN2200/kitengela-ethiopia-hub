@@ -6,6 +6,7 @@ import Link from "next/link"
 import { ArrowLeft, Calendar, Clock, Share2, User } from "lucide-react"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/blog/doro-wot-chicken-stew" },
   title:
     "Doro Wat: Ethiopia's Famous Spicy Chicken Stew | Kitengela Injera Hub",
   description:

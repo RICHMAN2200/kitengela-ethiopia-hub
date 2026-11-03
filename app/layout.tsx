@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, Playfair_Display } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { ScrollReveal } from '@/components/scroll-reveal'
 import './globals.css'
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
@@ -134,13 +135,19 @@ export default function RootLayout({
               "priceRange": "$$",
               "servesCuisine": "Ethiopian",
               "areaServed": ["Kitengela", "Athi River"],
-              "sameAs": ["https://wa.me/254719377666"],
+              "sameAs": [
+                "https://www.facebook.com/people/Kitengela-Injera-hub/61589508767893/?rdid=RxDjpii44yOVYLFB&share_url=https://www.facebook.com/share/18WFHzkxY2/",
+                "https://www.instagram.com/kitengelainjerahub",
+                "https://x.com/KitengelaInjerahub",
+                "https://wa.me/254719377666",
+              ],
             }),
           }}
         />
       </head>
 
       <body className={`${inter.variable} ${playfair.variable} font-sans antialiased`}>
+        <ScrollReveal />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
