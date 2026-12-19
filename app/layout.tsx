@@ -40,10 +40,10 @@ export const metadata: Metadata = {
   },
 
   // ✅ FIXED DOMAIN HERE
-  metadataBase: new URL('https://kitengelainjerahub.co.ke'),
+  metadataBase: new URL('https://www.kitengelainjerahub.co.ke'),
 
   alternates: {
-    canonical: 'https://kitengelainjerahub.co.ke',
+    canonical: 'https://www.kitengelainjerahub.co.ke',
   },
 
   openGraph: {
@@ -51,8 +51,7 @@ export const metadata: Metadata = {
     description:
       'Fresh homemade Ethiopian injera and premium traditional products delivered in Kitengela and Athi River. Order before 5PM for same-day delivery.',
 
-    // ✅ FIXED DOMAIN HERE
-    url: 'https://kitengelainjerahub.co.ke',
+    url: 'https://www.kitengelainjerahub.co.ke',
 
     siteName: 'Kitengela Injera Hub',
     locale: 'en_KE',
