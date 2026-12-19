@@ -81,6 +81,7 @@ export function Gallery() {
                   src={image.src}
                   alt={image.alt}
                   fill
+                  sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#4A2810]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -125,13 +126,15 @@ export function Gallery() {
             className="relative max-w-4xl max-h-[80vh] w-full"
             onClick={(e) => e.stopPropagation()}
           >
-            <Image
-              src={selectedImage.src}
-              alt={selectedImage.alt}
-              width={1200}
-              height={800}
-              className="w-full h-auto max-h-[80vh] object-contain rounded-lg"
-            />
+            <div className="relative h-[70vh]">
+              <Image
+                src={selectedImage.src}
+                alt={selectedImage.alt}
+                fill
+                sizes="(min-width: 1024px) 896px, calc(100vw - 32px)"
+                className="object-contain rounded-lg"
+              />
+            </div>
             <p className="text-white text-center mt-4 text-lg font-medium">
               {selectedImage.caption}
             </p>

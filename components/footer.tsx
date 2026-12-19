@@ -50,9 +50,10 @@ export function Footer() {
               <Image
                 src="/images/logo.png"
                 alt="Kitengela Injera Hub"
-                width={50}
-                height={50}
-                className="w-12 h-12 rounded-lg bg-white p-1"
+                width={1408}
+                height={768}
+                sizes="48px"
+                className="w-12 h-auto rounded-lg bg-white p-1 object-contain"
               />
               <span className="font-serif text-xl font-bold">
                 Kitengela Injera Hub

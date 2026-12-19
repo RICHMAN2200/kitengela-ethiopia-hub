@@ -54,9 +54,10 @@ export function Header() {
             <Image
               src="/images/logo.png"
               alt="Kitengela Injera Hub Logo"
-              width={60}
-              height={60}
-              className="w-14 h-14 object-contain transition-transform duration-300 hover:scale-105"
+              width={1408}
+              height={768}
+              sizes="56px"
+              className="w-14 h-auto object-contain transition-transform duration-300 hover:scale-105"
             />
             <span className="hidden sm:block font-serif text-lg font-bold text-foreground">
               Kitengela Injera Hub

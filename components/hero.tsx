@@ -97,8 +97,9 @@ export function Hero() {
                 <Image
                   src="/images/injera-header-dark.png"
                   alt="Traditional Ethiopian Injera Platter with colorful stews and vegetables - Kitengela Injera Hub"
-                  width={600}
-                  height={600}
+                  width={507}
+                  height={492}
+                  sizes="(min-width: 1024px) 512px, (min-width: 640px) 448px, calc(100vw - 32px)"
                   className="w-full h-auto object-cover"
                   priority
                 />
@@ -113,9 +114,10 @@ export function Hero() {
                 <Image
                   src="/images/logo.png"
                   alt="Kitengela Injera Hub Logo"
-                  width={80}
-                  height={80}
-                  className="w-16 h-16 object-contain"
+                  width={1408}
+                  height={768}
+                  sizes="64px"
+                  className="w-16 h-auto object-contain"
                 />
               </div>
               {/* Decorative elements */}
